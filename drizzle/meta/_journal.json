@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796526426318,
+      "tag": "0000_neat_the_hunter",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796552082357,
+      "tag": "0001_conscious_alex_wilder",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796552082358,
+      "tag": "0002_local_storage",
+      "breakpoints": true
+    }
+  ]
+}
